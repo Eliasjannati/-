@@ -1,0 +1,6 @@
+{
+  "name": "خونه مادر بزرگ",
+  "description": "بازی کژوال، بامزه و نوستالژیک کاوش در خانه ایرانی مادربزرگ با ماموریت‌های جذاب، اشیای پنهان، سورپرایزهای خنده‌دار و جوایز روزانه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
